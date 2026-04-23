@@ -1,0 +1,82 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(to bottom,#031926,#062c43,#0a4d68);
+    color:white;
+    text-align:center;
+}
+
+#game{
+    padding:20px;
+}
+
+h1{
+    color:#00ffff;
+    text-shadow:0 0 20px cyan;
+}
+
+.status{
+    display:flex;
+    justify-content:space-around;
+    margin:20px;
+    font-size:20px;
+}
+
+.enemy{
+    font-size:90px;
+    margin:20px;
+}
+
+.definition{
+    margin:20px;
+    font-size:22px;
+    color:#00ffcc;
+}
+
+#wordBox{
+    min-height:50px;
+    font-size:34px;
+    margin:20px;
+    letter-spacing:10px;
+    color:yellow;
+}
+
+#letters{
+    margin:20px;
+}
+
+.letter{
+    display:inline-block;
+    padding:15px 20px;
+    margin:8px;
+    background:#00ffff;
+    color:black;
+    font-size:28px;
+    border-radius:12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.letter:hover{
+    transform:scale(1.1);
+    background:white;
+}
+
+button{
+    padding:15px 35px;
+    font-size:22px;
+    background:#00ffcc;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:white;
+}
+
+#message{
+    margin-top:20px;
+    font-size:24px;
+    color:yellow;
+}

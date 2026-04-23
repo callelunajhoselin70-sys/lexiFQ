@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LexiFISQUI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+    <h1>LexiFQ</h1>
+
+    <div class="status">
+        <div> Vida enemigo: <span id="enemyLife">100</span></div>
+        <div> Puntaje: <span id="score">0</span></div>
+        <div>?Nivel: <span id="level">1</span></div>
+    </div>
+
+    <div class="enemy">??</div>
+
+    <div class="definition" id="definition">
+        Forma la palabra científica
+    </div>
+
+    <div id="wordBox"></div>
+
+    <div id="letters"></div>
+
+    <button onclick="checkWord()">Validar</button>
+
+    <div id="message"></div>
+</div>
+
+<script src="palabras.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
